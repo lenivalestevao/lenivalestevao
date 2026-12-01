@@ -77,6 +77,8 @@ Free, responsive, no-framework templates (HTML5 + CSS3 + JavaScript), MIT licens
 | 🔥 Flutter Habit Tracker: Daily Check-ins, Streaks, Heatmap, Stats (Dart) | Source only | [Repo](https://github.com/lenivalestevao/flutter-habit-tracker) |
 | 💬 Flutter Chat UI (WhatsApp style): Voice & Video Calls, Photos, Voice Messages, Location (Dart) | Source only | [Repo](https://github.com/lenivalestevao/flutter-chat-ui) |
 | 🎵 Flutter Music Player UI: Mini Player, Full-Screen Player, Queue, Search, Library (Dart) | Source only | [Repo](https://github.com/lenivalestevao/flutter-music-player-ui) |
+| 📅 Flutter Booking App: Services, Time Slots, Confirmation, Reschedule & Cancel (Dart) | Source only | [Repo](https://github.com/lenivalestevao/flutter-booking-app) |
+| ⚙️ Flutter Settings UI Kit: Profile, Notifications, Appearance, Privacy, Subscription (Dart) | Source only | [Repo](https://github.com/lenivalestevao/flutter-settings-ui-kit) |
 | ⚛️ React SaaS Dashboard: KPIs, Charts, Customers Table, Dark Mode (React + TypeScript) | Source only | [Repo](https://github.com/lenivalestevao/react-saas-dashboard) |
 | 🗂️ React Kanban Board: Drag & Drop, Cards, Filters, Dark Mode (React + TypeScript) | Source only | [Repo](https://github.com/lenivalestevao/react-kanban-board) |
 | 💰 React Expense Tracker: Charts, Categories, Filters, CSV Export, Dark Mode (React + TypeScript) | Source only | [Repo](https://github.com/lenivalestevao/react-expense-tracker) |
@@ -90,7 +92,7 @@ If a template saves you time, a ⭐ on the repo helps a lot!
 
 <br/>
 
-## 🌱 Open source: Dia Zero
+## 🌱 Open source: Dia Zero & Dia Dois
 
 **[diazero](https://github.com/lenivalestevao/diazero)** is a free, MIT-licensed plugin for Claude Code that I built to help the community plan projects before building them.
 
@@ -99,6 +101,13 @@ You describe an idea, answer a short interview, and get four ready-to-use files:
 ```bash
 claude plugin marketplace add lenivalestevao/diazero
 claude plugin install diazero@diazero
+```
+
+**[diadois](https://github.com/lenivalestevao/diadois)** is its companion for projects that already exist. It scans the code, gives it a reproducible health score, writes documentation from what is really there and works through the backlog one task at a time. Free, MIT-licensed, in Portuguese and English.
+
+```bash
+claude plugin marketplace add lenivalestevao/diadois
+claude plugin install diadois@diadois
 ```
 
 Feedback, ideas and pull requests are welcome, and a ⭐ on the repo helps others find it.
