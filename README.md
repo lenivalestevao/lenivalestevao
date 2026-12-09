@@ -24,7 +24,7 @@ Free resume builder in **Portuguese, English and Spanish**: 6 templates, ATS-fri
 
 ### [awesome-agentes-ia-python](https://github.com/lenivalestevao/awesome-agentes-ia-python)
 
-A Portuguese hub for building AI agents with Python, Claude Code and MCP: **9 guides**, **6 Agent Skills**, a working **MCP server** in pure Python, a small agent framework (mock, Claude and Ollama providers) and a verified catalog of 42 projects. Tested in CI.
+A Portuguese hub for building AI agents with Python, Claude Code and MCP: **18 guides**, **14 Agent Skills**, a working **MCP server** in pure Python, a small agent framework (mock, Claude and Ollama providers) and a verified catalog of 42 projects. Tested in CI.
 
 👉 **[Explore the repo](https://github.com/lenivalestevao/awesome-agentes-ia-python)**
 
