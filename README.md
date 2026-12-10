@@ -18,6 +18,12 @@ Free resume builder in **Portuguese, English and Spanish**: 6 templates, ATS-fri
 
 👉 **[Try it live](https://lenivalestevao.github.io/gerador-de-curriculo/)** · [Source code](https://github.com/lenivalestevao/gerador-de-curriculo)
 
+### 💬 [Wardly](https://github.com/lenivalestevao/wardly)
+
+Private AI auto-reply for WhatsApp that runs **100% on your computer** with Ollama. It never answers your family, never shares passwords or personal data, and replies in the languages you choose (English, Portuguese, Spanish or any other your model speaks). Node.js + Python, installed with a single npm command. Free for non-commercial use.
+
+👉 **[Source code](https://github.com/lenivalestevao/wardly)**
+
 <br/>
 
 ## 🤖 AI Agents in Python (Portuguese)
