@@ -108,7 +108,7 @@ If a template saves you time, a ⭐ on the repo helps a lot!
 
 <br/>
 
-## 🌱 Open source: Dia Zero & Dia Dois
+## 🌱 Open source: Dia Zero, Dia Dois & Dia Três
 
 **[diazero](https://github.com/lenivalestevao/diazero)** is a free, MIT-licensed plugin for Claude Code that I built to help the community plan projects before building them.
 
@@ -124,6 +124,13 @@ claude plugin install diazero@diazero
 ```bash
 claude plugin marketplace add lenivalestevao/diadois
 claude plugin install diadois@diadois
+```
+
+**[diatres](https://github.com/lenivalestevao/diatres)** closes the cycle: it takes working code to production. It scores release readiness, builds the CI pipeline from your real stack, cuts versioned releases with a changelog, writes a deploy runbook and plans the rollback. It never pushes or publishes on its own. Free, MIT-licensed, in Portuguese and English.
+
+```bash
+claude plugin marketplace add lenivalestevao/diatres
+claude plugin install diatres@diatres
 ```
 
 Feedback, ideas and pull requests are welcome, and a ⭐ on the repo helps others find it.
